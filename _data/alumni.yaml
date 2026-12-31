@@ -7,7 +7,6 @@
 
 - name: Julena Patel
   image: images/jpatel.jpg
-  role: undergrad 
   affiliation: University of Virginia, Biomedical Engineering
   links:
   email: hdh6ux@virginia.edu
@@ -19,3 +18,11 @@
   links:
   email: abhiramkashyap1@outlook.com
   linkedin: abhiram-kashyap-86a01b2b2
+
+- name: Oshil Ghimire
+  image: images/Ghimire_Oshil.jpg
+  affiliation: University of Virginia
+  links:
+  email: yyc2wf@virginia.edu
+  github: yyc2wf
+  linkedin: oshilghimire

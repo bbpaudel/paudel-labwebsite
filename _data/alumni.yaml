@@ -4,3 +4,12 @@
   current_position: 
   image: images/Abdi_Sepi.jpeg
   website: https://www.linkedin.com/in/sepideh-abdi-66887b3a5/
+
+- name: Julena Patel
+  image: images/jpatel.jpg
+  role: undergrad 
+  affiliation: University of Virginia, Biomedical Engineering
+  group: trainee
+  links:
+  email: hdh6ux@virginia.edu
+  linkedin: julena-patel

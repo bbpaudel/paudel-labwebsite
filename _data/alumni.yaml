@@ -9,7 +9,13 @@
   image: images/jpatel.jpg
   role: undergrad 
   affiliation: University of Virginia, Biomedical Engineering
-  group: trainee
   links:
   email: hdh6ux@virginia.edu
   linkedin: julena-patel
+
+- name: Abhiram Kashyap
+  image: images/abhiram_k.png
+  affiliation: Thomas Jefferson High School for Science and Technology 
+  links:
+  email: abhiramkashyap1@outlook.com
+  linkedin: abhiram-kashyap-86a01b2b2
